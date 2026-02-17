@@ -1,0 +1,7 @@
+mkdir TaskTrackerCLI && cd TaskTrackerCLI
+git init
+TaskTrackerCLI/
+├── src/
+│   └── Main.java
+├── tasks.json
+└── README.md
